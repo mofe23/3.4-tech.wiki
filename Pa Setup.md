@@ -48,9 +48,9 @@
 2. Mono Sub Output: Output 1
 3. Stereo Top Outputs: Output 3 & 4
 
-![mage-20180518230715](/var/folders/tk/8c4l_dl10011rg0_wkr4lgn40000gn/T/abnerworks.Typora/image-201805182307157.png)
+![mage-20180518230715](xilica-xd4080-front.png)
 
-![mage-20180518230628](/var/folders/tk/8c4l_dl10011rg0_wkr4lgn40000gn/T/abnerworks.Typora/image-201805182306283.png)
+![mage-20180518230628](xilica-xd4080-back.png)
 
 
 
@@ -58,9 +58,9 @@
 
 [Manual](http://www.camcoaudio.com/downloads/VUM2x_GB_2005-2008-R4_11-2008_screen.pdf)
 
-![](http://www.camcoaudio.com/pictures/product/vortexamp2.jpg)
+![](vortexamp2.jpg)
 
-![mage-20180518231801](/var/folders/tk/8c4l_dl10011rg0_wkr4lgn40000gn/T/abnerworks.Typora/image-201805182318015.png)
+![mage-20180518231801](camco-vortex-v200-front-back.png)
 
 ## Fullrange Top Lambda Labs TX2
 
